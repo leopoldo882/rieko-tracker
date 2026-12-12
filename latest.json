@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T00:25:30+00:00",
+ "generated": "2026-12-12T23:05:20+00:00",
  "date": "2026-12-12",
  "specs": {
   "Evolution Plus 1000 EC": "1,00 HP · 4 stadi di triturazione · motore a induzione",
@@ -618,17 +618,6 @@
   {
    "date": "2026-12-12",
    "site": "amazon.it",
-   "product_name": "InSinkErator HWT300 InSinkErator HWT300 Serbatoio dell'acqua calda istantanea digitale",
-   "price_eur": 715.99,
-   "url": "https://www.amazon.it/dp/B08P5Q17XT",
-   "stock_status": "unknown",
-   "seller": "Amazon US",
-   "model": null,
-   "category": "tap"
-  },
-  {
-   "date": "2026-12-12",
-   "site": "amazon.it",
    "product_name": "InSinkErator unità di smaltimento rifiuti Modello S60 con Interruttore dell'Aria - unità di smaltimento rifiuti Alimentari per Uso lavello w/Manuale di Istruzioni - Accessori e Gadget per lavello da",
    "price_eur": 257.28,
    "url": "https://www.amazon.it/dp/B08463TN63",
@@ -641,7 +630,7 @@
    "date": "2026-12-12",
    "site": "amazon.it",
    "product_name": "InSinkErator Badger 5 - Set di smaltimento della spazzatura e interruttore per lavello",
-   "price_eur": 251.57,
+   "price_eur": 251.58,
    "url": "https://www.amazon.it/dp/B0B6V2LGNF",
    "stock_status": "unknown",
    "seller": "Amazon US",
@@ -657,17 +646,6 @@
    "stock_status": "unknown",
    "seller": "BDG LLC IT",
    "model": null,
-   "category": "disposer"
-  },
-  {
-   "date": "2026-12-12",
-   "site": "amazon.it",
-   "product_name": "InSinkErator Badger 5, smaltimento dei rifiuti, serie standard 1/2 HP a alimentazione continua, nero, set da 1 e attrezzatura idraulica InSinkErator DWC-00",
-   "price_eur": 188.89,
-   "url": "https://www.amazon.it/dp/B072BX37L2",
-   "stock_status": "unknown",
-   "seller": "Amazon US",
-   "model": "Badger 5",
    "category": "disposer"
   },
   {
@@ -696,44 +674,11 @@
    "date": "2026-12-12",
    "site": "amazon.it",
    "product_name": "InSinkErator Distributore di acqua da banco da 1 gallone cromato moderno",
-   "price_eur": 581.54,
+   "price_eur": 581.52,
    "url": "https://www.amazon.it/dp/B000WJSGM8",
    "stock_status": "unknown",
    "seller": "Amazon US",
    "model": null,
-   "category": "tap"
-  },
-  {
-   "date": "2026-12-12",
-   "site": "amazon.it",
-   "product_name": "InSinkErator F-GN1100C Dispenser istantaneo di Acqua Calda contemporanea, Solo Rubinetto, Finitura cromata, Taglia unica",
-   "price_eur": 752.67,
-   "url": "https://www.amazon.it/dp/B000GQPTU4",
-   "stock_status": "unknown",
-   "seller": "BDG LLC IT",
-   "model": "GN1100",
-   "category": "tap"
-  },
-  {
-   "date": "2026-12-12",
-   "site": "amazon.it",
-   "product_name": "InSinkErator F-HC1100C Dispenser di Acqua Calda e Fredda istantaneo Contemporaneo, Finitura cromata, Taglia unica",
-   "price_eur": 490.14,
-   "url": "https://www.amazon.it/dp/B000GQTCAM",
-   "stock_status": "unknown",
-   "seller": "Amazon US",
-   "model": "HC1100",
-   "category": "tap"
-  },
-  {
-   "date": "2026-12-12",
-   "site": "amazon.it",
-   "product_name": "InSinkErator F-H3300C Modern Instant Hot Water Dispenser - Faucet Only, Chrome",
-   "price_eur": 579.21,
-   "url": "https://www.amazon.it/dp/B0071EV5FW",
-   "stock_status": "unknown",
-   "seller": "Amazon US",
-   "model": "H3300",
    "category": "tap"
   },
   {
@@ -757,17 +702,6 @@
    "seller": "Amazon US",
    "model": null,
    "category": "disposer"
-  },
-  {
-   "date": "2026-12-12",
-   "site": "amazon.it",
-   "product_name": "InSinkErator Rubinetto erogatore di acqua calda F-GN1100CRB F-GN1100-CRB, bronzo lucidato ad olio classico",
-   "price_eur": 489.31,
-   "url": "https://www.amazon.it/dp/B00NO56XIG",
-   "stock_status": "unknown",
-   "seller": "Amazon US",
-   "model": "GN1100",
-   "category": "tap"
   }
  ]
 }
