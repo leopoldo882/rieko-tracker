@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T02:58:52+00:00",
+ "generated": "2026-12-16T17:57:33+00:00",
  "date": "2026-12-16",
  "specs": {
   "Evolution Plus 1000 EC": "1,00 HP · 4 stadi di triturazione · motore a induzione",
@@ -608,7 +608,7 @@
    "date": "2026-12-16",
    "site": "amazon.it",
    "product_name": "InSinkErator PRO750CORD Pro Series 3/4 HP Smaltimento dei rifiuti alimentari con tecnologia Evolution Series, Powercord incluso InSinkErator",
-   "price_eur": 477.37,
+   "price_eur": 441.13,
    "url": "https://www.amazon.it/dp/B00DP0FQSI",
    "stock_status": "unknown",
    "seller": "Amazon US",
@@ -618,9 +618,9 @@
   {
    "date": "2026-12-16",
    "site": "amazon.it",
-   "product_name": "InSinkErator HWT300 InSinkErator HWT300 Serbatoio dell'acqua calda istantanea digitale",
-   "price_eur": 714.39,
-   "url": "https://www.amazon.it/dp/B08P5Q17XT",
+   "product_name": "InSinkErator 45394AU-ISE InSinkErator 45394-ISE Distributori di acqua calda e fredda moderni",
+   "price_eur": 702.67,
+   "url": "https://www.amazon.it/dp/B097YSSLBW",
    "stock_status": "unknown",
    "seller": "Amazon US",
    "model": null,
@@ -640,17 +640,6 @@
   {
    "date": "2026-12-16",
    "site": "amazon.it",
-   "product_name": "INSINKERATOR LEDefense Flangia per lo smaltimento dei rifiuti, accessorio antimicrobico LED per smaltimento rifiuti INSINKERATOR, FLG-SS-LED",
-   "price_eur": 181.47,
-   "url": "https://www.amazon.it/dp/B0G7QBHVPB",
-   "stock_status": "unknown",
-   "seller": "BDG LLC IT",
-   "model": null,
-   "category": "disposer"
-  },
-  {
-   "date": "2026-12-16",
-   "site": "amazon.it",
    "product_name": "INSINKERATOR ONDA HC-WAVEC-SS",
    "price_eur": 618.29,
    "url": "https://www.amazon.it/dp/B000X17A9U",
@@ -662,19 +651,19 @@
   {
    "date": "2026-12-16",
    "site": "amazon.it",
-   "product_name": "InSinkErator Serbatoio in acciaio inox, sistema HC250C-SS HOT250, rubinetto a 2 maniglie in cromo con erogatore istantaneo per acqua calda/fredda compatibile con filtro da 2/3 galloni",
-   "price_eur": 530.33,
-   "url": "https://www.amazon.it/dp/B0C6W53JKZ",
+   "product_name": "INSINKERATOR LEDefense Flangia per lo smaltimento dei rifiuti, accessorio antimicrobico LED per smaltimento rifiuti INSINKERATOR, FLG-SS-LED",
+   "price_eur": 181.47,
+   "url": "https://www.amazon.it/dp/B0G7QBHVPB",
    "stock_status": "unknown",
-   "seller": "Amazon US",
-   "model": "HOT250",
-   "category": "tap"
+   "seller": "BDG LLC IT",
+   "model": null,
+   "category": "disposer"
   },
   {
    "date": "2026-12-16",
    "site": "amazon.it",
    "product_name": "InSinkErator Distributore di acqua da banco da 1 gallone cromato moderno",
-   "price_eur": 581.57,
+   "price_eur": 582.96,
    "url": "https://www.amazon.it/dp/B000WJSGM8",
    "stock_status": "unknown",
    "seller": "Amazon US",
@@ -684,13 +673,13 @@
   {
    "date": "2026-12-16",
    "site": "amazon.it",
-   "product_name": "InSinkErator F-GN1100C Dispenser istantaneo di Acqua Calda contemporanea, Solo Rubinetto, Finitura cromata, Taglia unica",
-   "price_eur": 758.25,
-   "url": "https://www.amazon.it/dp/B000GQPTU4",
+   "product_name": "Insinkerator Evolution Plus 1000 EC - Tritatutto da cucina con motore a induzione da 1 CV con interruttore dell'aria",
+   "price_eur": 803.55,
+   "url": "https://www.amazon.it/dp/B00CWY2T2E",
    "stock_status": "unknown",
-   "seller": "BDG LLC IT",
-   "model": "GN1100",
-   "category": "tap"
+   "seller": "unknown",
+   "model": "Evolution Plus 1000 EC",
+   "category": "disposer"
   },
   {
    "date": "2026-12-16",
@@ -713,17 +702,6 @@
    "seller": "Amazon US",
    "model": null,
    "category": "disposer"
-  },
-  {
-   "date": "2026-12-16",
-   "site": "amazon.it",
-   "product_name": "InSinkErator Rubinetto erogatore di acqua calda F-GN1100CRB F-GN1100-CRB, bronzo lucidato ad olio classico",
-   "price_eur": 493.72,
-   "url": "https://www.amazon.it/dp/B00NO56XIG",
-   "stock_status": "unknown",
-   "seller": "Amazon US",
-   "model": "GN1100",
-   "category": "tap"
   }
  ]
 }
